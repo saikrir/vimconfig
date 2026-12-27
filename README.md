@@ -9,3 +9,5 @@ You will need following packages installed
 - fzf
 - rust_analyzer
 - gopls
+
+On Fedora use `sudo dnf install ripgrep fd fzf`
