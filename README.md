@@ -10,4 +10,6 @@ You will need following packages installed
 - rust_analyzer
 - gopls
 
+Rust Analyzer: `rustup component add rust-analyzer`
+
 On Fedora use `sudo dnf install ripgrep fd fzf`
